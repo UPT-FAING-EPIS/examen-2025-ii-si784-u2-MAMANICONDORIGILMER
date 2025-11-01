@@ -1,0 +1,5 @@
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Specs\obj\Debug\net8.0\MusicApp.Specs.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Specs\obj\Debug\net8.0\MusicApp.Specs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Specs\obj\Debug\net8.0\MusicApp.Specs.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Specs\obj\Debug\net8.0\MusicApp.Specs.AssemblyInfo.cs
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Specs\obj\Debug\net8.0\MusicApp.Specs.csproj.CoreCompileInputs.cache

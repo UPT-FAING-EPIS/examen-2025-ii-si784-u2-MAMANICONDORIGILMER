@@ -1,0 +1,6 @@
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_MusicApp.Tests
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\obj\Debug\net8.0\MusicApp.Tests.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\obj\Debug\net8.0\MusicApp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\obj\Debug\net8.0\MusicApp.Tests.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\obj\Debug\net8.0\MusicApp.Tests.AssemblyInfo.cs
+C:\Users\HP\Documents\EXAMEN DE CALIDAD_GILMER\MusicCommandExercise\MusicApp.Tests\obj\Debug\net8.0\MusicApp.Tests.csproj.CoreCompileInputs.cache
